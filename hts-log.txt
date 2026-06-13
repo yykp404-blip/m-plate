@@ -1,0 +1,46 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 13 Jun 2026 12:42:17 at https://myhsrpsewa.shop +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://myhsrpsewa.shop -O1 "C:\Vipul Drive\HSRP" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+12:43:22	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.html (from https://myhsrpsewa.shop/)
+12:43:22	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/plate/VahanBookingDetail1b031b031b03.html?id=hsrp (from https://myhsrpsewa.shop/)
+12:43:22	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/plate/VahanBookingDetailf24bf24bf24b.html?id=ElectricVehicle (from https://myhsrpsewa.shop/)
+12:43:22	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/plate/VahanBookingDetail183b183b183b.html?id=Trailer (from https://myhsrpsewa.shop/)
+12:43:22	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/sticker/VahanBookingDetail.html (from https://myhsrpsewa.shop/)
+12:43:22	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/plate/ReplacementBooking.html (from https://myhsrpsewa.shop/)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js (from https://myhsrpsewa.shop/)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/htdocs_error/page_not_found.svg (from https://myhsrpsewa.shop/apple-touch-icon.html)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/fontawesome-webfont3e6e3e6e3e6e.eot?v=4.7.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/fontawesome-webfontd41dd41dd41d.eot? (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/fontawesome-webfont3e6e3e6e3e6e.woff2?v=4.7.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/fontawesome-webfont3e6e3e6e3e6e.woff?v=4.7.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/fontawesome-webfont3e6e3e6e3e6e.ttf?v=4.7.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/fontawesome-webfont3e6e3e6e3e6e.svg?v=4.7.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/Material-Design-Iconic-Fontd1f1d1f1d1f1.woff2?v=2.2.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/Material-Design-Iconic-Fontd1f1d1f1d1f1.woff?v=2.2.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:13	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assetsfile/fonts/Material-Design-Iconic-Fontd1f1d1f1d1f1.ttf?v=2.2.0 (from https://myhsrpsewa.shop/assetsfile/css/plugin.css)
+12:44:27	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/Plate/ReplacementBooking-2.html (from https://myhsrpsewa.shop/trackorder)
+12:44:28	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/Index-3.html (from https://myhsrpsewa.shop/ordercancel)
+12:44:28	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assets/css/app64e564e5.css?1603105793 (from https://myhsrpsewa.shop/receiptvalidity)
+12:44:28	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/connect.facebook.net/en_US/fbevents.html (from https://myhsrpsewa.shop/receiptvalidity)
+12:44:28	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/assets/js/app93199319.js?1603105714 (from https://myhsrpsewa.shop/receiptvalidity)
+12:44:28	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/scripts/moment.min.html (from https://myhsrpsewa.shop/receiptvalidity)
+12:44:31	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.html (from https://myhsrpsewa.shop/plate/vahanbookingdetail)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/signals/config/ (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/t (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/e (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/signals/plugins/ (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/schema.org/ (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/t.resolvedLink (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/o (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/signals/iwl.js (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/signals/iwl.js?pixel_id= (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/n.dl (from https://connect.facebook.net/en_US/fbevents.js)
+12:44:36	Error: 	"Not Found" (404) at link https://myhsrpsewa.shop/n.rl (from https://connect.facebook.net/en_US/fbevents.js)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 19 seconds : 155 links scanned, 119 files written (26558150 bytes overall) [21925484 bytes received at 157737 bytes/sec], 25279872 bytes transferred using HTTP compression in 122 files, ratio 80%, 1.0 requests per connection
+(35 errors, 0 warnings, 0 messages)
